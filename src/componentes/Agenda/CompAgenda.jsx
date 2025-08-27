@@ -1,4 +1,5 @@
 import React, {useState} from "react";
+
 import './CompAgenda.css'
 
 export default function ListaEventosInteractiva() {
@@ -55,7 +56,7 @@ export default function ListaEventosInteractiva() {
 
     const limpiarCampos = ()=>{
         setForm({nombre: "", email:"", telefono:""});
-    }
+    };
 
     return (
         <form onSubmit={handleSummit} className='contAgenda'>
@@ -64,6 +65,7 @@ export default function ListaEventosInteractiva() {
                 type="text" 
                 value={form.nombre}
                 onChange={handleForm}
+                //onChange={(e)=>setFiltro(e.target.value)}
                 placeholder="Nombre"
             />
             <input 

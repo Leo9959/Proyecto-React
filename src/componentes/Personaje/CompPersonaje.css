@@ -2,3 +2,22 @@
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   text-align: center;
 }
+
+.contenPerson{
+  background-color: rgb(155, 114, 74);
+  border-radius: 10px;
+  height: 100px;
+  width: 500px;
+  margin: 20px auto;
+  text-align: center;
+  box-shadow: 10px 10px 12px black;
+}
+
+.contenPer{
+  border-radius: 10px;
+  height: 150px;
+  width: 250px;
+  margin-right: 25px;
+  text-align: center;
+  box-shadow: 10px 10px 12px black;
+}
